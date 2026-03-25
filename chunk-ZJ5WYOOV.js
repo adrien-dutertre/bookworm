@@ -1,0 +1,1 @@
+import{H as i}from"./chunk-M6HUTI6C.js";var t=class r{transform(e,n){return e??n}static \u0275fac=function(n){return new(n||r)};static \u0275pipe=i({name:"defaultUndefinedPipe",type:r,pure:!0})};export{t as a};
